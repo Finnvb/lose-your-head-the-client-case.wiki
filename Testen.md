@@ -13,8 +13,6 @@ Ook heb ik Lighthouse gebruikt om de performance van de website te testen.
 
 ![afbeelding](https://user-images.githubusercontent.com/26089533/195086937-bcd1bbd4-2fe9-4da5-b2c9-c4d79aa88ce1.png)
 
-Er waren een aantal dingen die verbeterd kon worden voor het verbeteren van de performance. Denk hierbij het beter optimaliseren van de images, images een width en height geven, ervoor zorgen dat tekst zichtbaar blijft tijdens het laden van webfonts etc.
-
 Uit de Lighthouse check kwam naar voren dat je de performance vooral kan verbeteren door de images te optimaliseren. Bijvoorbeeld door de images een next-gen format te geven(WebP ipv PNG), elke image een expliciete width en height te geven en de bestandsgroottes te verminderen.
 
 ## Responsive
