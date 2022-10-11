@@ -26,6 +26,24 @@ const createClient = (params) => {
 export default createClient
 ```
 
+createClient wordt geïmporteerd. De data van de custom type ```story``` wordt ingeladen en gestopt in een variabele document. Als document bestaat, wordt het teruggegeven, zo niet krijg je een error.
+```
+import createClient from '$lib/prismicClient'
+
+export async function load({ fetch, request }) {
+	const client = createClient({ fetch, request });
+	const document = await client.getAllByType('story');
+
+//   console.log(document);
+
+	if (document) {
+		return { document };
+	}
+
+	error(404, 'Not found');
+}
+```
+
 
 Voor animaties heb ik een pageTransition component gemaakt. Svelte heeft zelf animaties waar je gebruik van kunt maken. In de script tag importeer ik de fly animatie.
 ```
