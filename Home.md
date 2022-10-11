@@ -8,7 +8,8 @@ Welcome to the lose-your-head-the-client-case wiki!
 * [Testen](https://github.com/Finnvb/lose-your-head-the-client-case/wiki/Testen)
 * [Integreren](https://github.com/Finnvb/lose-your-head-the-client-case/wiki/Integreren)
 
-## Code en issues
+## Meer links
 
 * [Code](https://github.com/Finnvb/lose-your-head-the-client-case)
 * [Issues](https://github.com/Finnvb/lose-your-head-the-client-case/issues)
+* [User Story](https://github.com/Finnvb/lose-your-head-the-client-case/wiki/User-Story)
