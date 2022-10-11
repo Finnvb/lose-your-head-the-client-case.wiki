@@ -21,5 +21,5 @@ Na de analysefase ben ik gaan ontwerpen. Tijdens deze fase heb ik een [User Stor
 ![afbeelding](https://user-images.githubusercontent.com/26089533/195066649-386ad97b-0910-48f2-9fe9-ff22372a7275.png)
 
 ### Story
-![afbeelding](https://user-images.githubusercontent.com/26089533/195066830-5e2b2718-2f9c-41ec-9330-8208232b6525.png)
+![afbeelding](https://user-images.githubusercontent.com/26089533/195067012-268a96b1-62f2-4a7d-bdce-c42f0fa2c354.png)
 
