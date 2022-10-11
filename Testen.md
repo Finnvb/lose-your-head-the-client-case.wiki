@@ -16,3 +16,30 @@ Ook heb ik Lighthouse gebruikt om de performance van de website te testen.
 Er waren een aantal dingen die verbeterd kon worden voor het verbeteren van de performance. Denk hierbij het beter optimaliseren van de images, images een width en height geven, ervoor zorgen dat tekst zichtbaar blijft tijdens het laden van webfonts etc.
 
 Uit de Lighthouse check kwam naar voren dat je de performance vooral kan verbeteren door de images te optimaliseren. Bijvoorbeeld door de images een next-gen format te geven(WebP ipv PNG), elke image een expliciete width en height te geven en de bestandsgroottes te verminderen.
+
+## Responsive
+
+Verder heb ik de website responsive gemaakt zodat het op mobiel er ook goed uitziet. Dit heb ik gedaan door middel van media queries. Als de breedte van het scherm kleiner is dan 40rem wordt de code tussen haakjes uitgevoerd.
+ 
+
+```
+@media (max-width: 40em) {
+		div {
+			flex-direction: column-reverse;
+		}
+
+		h1 {
+			font-size: 3rem;
+		}
+
+		h2 {
+			font-size: 1.2rem;
+		}
+
+		div img {
+			margin-bottom: 2rem;
+			width: 300px;
+		}
+	}
+```
+
