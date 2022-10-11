@@ -19,7 +19,7 @@ Uit de Lighthouse check kwam naar voren dat je de performance vooral kan verbete
 
 ## Responsive
 
-Verder heb ik de website responsive gemaakt zodat het op mobiel er ook goed uitziet. Dit heb ik gedaan door middel van media queries. Als de breedte van het scherm kleiner is dan 40rem wordt de code tussen haakjes uitgevoerd.
+Verder heb ik de website responsive gemaakt zodat het op mobiel er ook goed uitziet. Dit heb ik gedaan door middel van media queries. Als de breedte van het scherm kleiner is dan 40em wordt de code tussen haakjes uitgevoerd.
  
 
 ```
