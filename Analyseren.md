@@ -1,5 +1,1 @@
-Tijdens de analysefase, hebben wij als groep van Ilojo Bar een briefing gehouden met de opdrachtgever vervolgens hebben wij een [debriefing](https://github.com/JustinLung/the-client-briefing-debriefing) geschreven voor de opdrachtgever. Als eerst hebben wij een datamodel geschetst om deze vervolgens in een Headless CMS te zetten. Nadat we dit hebben gedaan, ben ik verder gegaan naar de ontwerpfase.
-
-
-
 Tijdens de analysefase hebben wij een meeting via Teams gehouden met de opdrachtgever van Ilojo Bar, Femke van Zeijl. Tijdens deze meeting werd de opdracht uitgelegd en wat de verwachtingen zijn. Na deze meeting hebben we gezamenlijk een debriefing geschreven en naar de opdrachtgever gestuurd. Vervolgens heb ik een [contentanalyse](https://github.com/Finnvb/lose-your-head-content-first/wiki) gemaakt. Hierin heb ik al bestaande prototypes van de Ilojo Bar onderzocht zodat ik erachter kan komen wat de pagina- en datastructuur is. Zodra ik weet wat de datastructuur is kan ik deze gebruiken in een Headless CMS.
