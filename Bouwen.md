@@ -25,3 +25,37 @@ const createClient = (params) => {
 
 export default createClient
 ```
+
+
+Voor animaties heb ik een pageTransition component gemaakt. Svelte heeft zelf animaties waar je gebruik van kunt maken. In de script tag importeer ik de fly animatie.
+```
+<script>
+	import { fly } from 'svelte/transition';
+	export let pathname = '';
+</script>
+
+{#key pathname}
+	<div in:fly={{ x: -5, duration: 500, delay: 500 }} out:fly={{ x: 5, duration: 500 }}>
+		<slot />
+	</div>
+{/key}
+```
+
+
+In de +layout.svelte bestand maak ik gebruik van dit component. Ik omwikkel ```<slot></slot>``` met de pageTransition component waardoor elke pagina een korte fly-in animatie krijgt.
+```
+<script>
+import PageTransition from '$lib/components/PageTransition.svelte';
+
+/** @type {import('./$types').LayoutData} */
+export let data;
+    import '../styles/global.css'
+
+</script>
+
+
+<PageTransition pathname={data.pathname}>
+<slot></slot>
+
+</PageTransition>
+```
