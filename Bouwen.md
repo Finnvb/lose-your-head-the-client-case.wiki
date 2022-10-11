@@ -8,7 +8,7 @@ Prismic is een Headless CMS. Het is een CMS backend voor je websites en webapps.
 
 ## Code voorbeelden
 
-``import * as prismic from '@prismicio/client'
+`import * as prismic from '@prismicio/client'
 
 
 
@@ -19,4 +19,4 @@ const createClient = (params) => {
   return client
 }
 
-export default createClient``
+export default createClient`
