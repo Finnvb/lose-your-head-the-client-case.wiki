@@ -13,3 +13,4 @@ Welcome to the wiki!
 * [Code](https://github.com/Finnvb/lose-your-head-the-client-case)
 * [Issues](https://github.com/Finnvb/lose-your-head-the-client-case/issues)
 * [User Story](https://github.com/Finnvb/lose-your-head-the-client-case/wiki/User-Story)
+* [Content Analyse](https://github.com/Finnvb/lose-your-head-content-first)
